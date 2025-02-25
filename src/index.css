@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --grid-opacity: 0.05;
+  }
+  
+  .dark {
+    --grid-opacity: 0.05;
+  }
+}
+
+body {
+  @apply antialiased;
+}

@@ -8,17 +8,17 @@ export const skills: Skill[] = [
   {
     icon: 'Database',
     title: 'Data Analysis',
-    technologies: 'Python, R, SQL, Pandas, NumPy, Excel'
+    technologies: 'Python, SQL, Pandas, NumPy, Excel'
   },
   {
     icon: 'Brain',
     title: 'Machine Learning',
-    technologies: 'TensorFlow, PyTorch, Scikit-learn, Keras, XGBoost'
+    technologies: 'TensorFlow, Scikit-learn, Keras, XGBoost'
   },
   {
     icon: 'BarChart',
     title: 'Visualization',
-    technologies: 'Tableau, Power BI, Matplotlib, Seaborn, D3.js'
+    technologies: 'Tableau, Power BI, Matplotlib, Seaborn'
   },
   {
     icon: 'Server',
@@ -28,22 +28,22 @@ export const skills: Skill[] = [
   {
     icon: 'Database',
     title: 'Database Management',
-    technologies: 'MySQL, PostgreSQL, MongoDB, Redis, Oracle Database'
+    technologies: 'SQL, MSSQL Server, ETL'
   },
   {
     icon: 'Cloud',
     title: 'Cloud Computing',
-    technologies: 'AWS, Azure, Google Cloud, Kubernetes, Docker'
+    technologies: 'Azure, Kubernetes, Docker'
   },
   {
     icon: 'Robot',
     title: 'Artificial Intelligence',
-    technologies: 'OpenAI, Hugging Face, TensorFlow, PyTorch, Deep Learning'
+    technologies: 'OpenAI, Hugging Face, TensorFlow, Deep Learning'
   },
   {
     icon: 'Book',
     title: 'DevOps',
-    technologies: 'Jenkins, Git, GitHub Actions, Ansible, Terraform'
+    technologies: 'Git, GitHub Actions'
   },
   {
     icon: 'Lightbulb',

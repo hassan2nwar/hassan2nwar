@@ -11,7 +11,7 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-  image: 'https://raw.githubusercontent.com/hassancodeanwar/BraineeClassifier/main/assets/logo.png', 
+  image: 'https://img.freepik.com/premium-photo/understanding-complexity-human-brain-anatomy-exploring-regions-functions_578399-6191.jpg', 
   title: 'BraineeClassifier',
   description: 'A deep learning-based classification model designed for brain tumor detection and diagnosis.',
   technologies: ['Python', 'TensorFlow', 'Keras', 'flask', 'react'],

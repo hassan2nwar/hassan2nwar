@@ -11,7 +11,7 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-  image: 'https://www.whoscored.com/articles/I9yuFYHBDkyqcjfi2qpU4A/show/euro-2012-focus-the-final-spain-vs-italy',
+  image: 'https://d2zywfiolv4f83.cloudfront.net/img/blog/2012%2f6%2fSPA-ITA-Top(A).jpg',
   title: 'Euro 2012 Data Analysis',
   description: 'Analyzed the Euro 2012 dataset using Python and pandas to extract key insights on team performances.',
   technologies: ['Python', 'Pandas', 'ydata_profiling'],

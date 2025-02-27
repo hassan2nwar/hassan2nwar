@@ -11,6 +11,21 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+  image: 'https://raw.githubusercontent.com/hassancodeanwar/BraineeClassifier/main/assets/logo.png', 
+  title: 'BraineeClassifier',
+  description: 'A deep learning-based classification model designed for brain tumor detection and diagnosis.',
+  technologies: ['Python', 'TensorFlow', 'Keras', 'flask', 'react'],
+  longDescription: 'BraineeClassifier is an AI-powered model for brain tumor classification, leveraging deep learning techniques to detect and categorize different types of brain tumors from MRI scans. It utilizes CNN architectures trained on a labeled dataset to provide accurate and reliable predictions, assisting in medical diagnostics.',
+  githubUrl: 'https://github.com/hassancodeanwar/BraineeClassifier',
+  demoUrl: 'https://brainee-classifier-web.vercel.app/',
+  achievements: [
+    'Achieved high classification accuracy for brain tumor detection',
+    'Implemented CNN-based architecture for medical imaging analysis',
+    'Automated preprocessing and augmentation for improved model robustness',
+    'Provides real-time predictions with a user-friendly interface'
+  ]
+},
+  {
   image: 'https://d2zywfiolv4f83.cloudfront.net/img/blog/2012%2f6%2fSPA-ITA-Top(A).jpg',
   title: 'Euro 2012 Data Analysis',
   description: 'Analyzed the Euro 2012 dataset using Python and pandas to extract key insights on team performances.',

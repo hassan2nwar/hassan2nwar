@@ -14,12 +14,21 @@ export function ProjectDetails() {
         <div className="text-center relative">
           <h2 className="text-3xl font-bold mb-6 text-dark dark:text-white">Project not found</h2>
           <Link 
-            to="/" 
-            className="inline-flex items-center gap-2 px-6 py-3 bg-primary hover:bg-primary-dark text-white rounded-xl transition-all hover:scale-105"
-          >
-            <ArrowLeft size={20} />
-            Return to homepage
-          </Link>
+              to="/"
+              onClick={() => {
+                setTimeout(() => {
+                  const projectsSection = document.getElementById("projects-section");
+                  if (projectsSection) {
+                    projectsSection.scrollIntoView({ behavior: "smooth" });
+                  }
+                }, 100);
+              }}
+              className="inline-flex items-center gap-2 px-6 py-3 bg-primary hover:bg-primary-dark text-white rounded-xl transition-all hover:scale-105"
+            >
+              <ArrowLeft size={20} />
+              Return to homepage
+            </Link>
+
         </div>
       </div>
     );

@@ -11,6 +11,20 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+  image: 'https://www.whoscored.com/articles/I9yuFYHBDkyqcjfi2qpU4A/show/euro-2012-focus-the-final-spain-vs-italy',
+  title: 'Euro 2012 Data Analysis',
+  description: 'Analyzed the Euro 2012 dataset using Python and pandas to extract key insights on team performances.',
+  technologies: ['Python', 'Pandas', 'ydata_profiling'],
+  longDescription: 'This project analyzes the Euro 2012 dataset, focusing on extracting insights such as goal statistics, discipline records, and key performance metrics. The dataset includes team names, goals scored, shots on target, yellow and red cards received, and passing and shooting accuracy. The analysis covers general statistics, team performances, and key trends from the tournament.',
+  githubUrl: 'https://github.com/hassancodeanwar/AI_Projects/tree/main/UEFA_EURO_2012_Analysis',
+  achievements: [
+    'Extracted key performance metrics from Euro 2012 teams',
+    'Calculated discipline statistics such as average yellow cards per team',
+    'Identified high-scoring teams with more than 6 goals',
+    'Utilized pandas for efficient data manipulation'
+  ]
+},
+  {
     image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800',
     title: 'Predictive Analytics System',
     description: 'Built an end-to-end machine learning pipeline for customer churn prediction with 92% accuracy.',

@@ -41,7 +41,7 @@ export const projects: Project[] = [
   ]
 },
 {
-  "image": "https://github.com/hassancodeanwar/Upwork/blob/main/img/NYT.png?raw=true",
+  "image": "https://github.com/hassancodeanwar/Upwork/blob/main/NYT_BestSellerBooks/img/NYT.png?raw=true",
   "title": "NYT Bestsellers Books Scraper",
   "description": "A Python-based scraper that extracts book details from the New York Times Bestsellers page, including title, author, publisher, and weeks on the list.",
   "technologies": ["Python", "BeautifulSoup", "Requests", "Pandas", "OpenPyxl"],

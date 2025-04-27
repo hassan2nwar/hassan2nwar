@@ -11,7 +11,7 @@ export interface Project {
 
 export const projects: Project[] = [
  {
-  image: 'https://img.freepik.com/premium-photo/artificial-intelligence-concept-ai-chip-processor-digital-brain-technology_578399-6192.jpg', 
+  image: 'https://github.com/hassananwar01/img/blob/main/thumbnail.png?raw=true', 
   title: 'CheScan-AI',
   description: 'An AI-powered tool for chemical structure analysis and visualization.',
   technologies: ['TypeScript', 'JavaScript', 'HTML', 'CSS'],

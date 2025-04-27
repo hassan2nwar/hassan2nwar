@@ -10,6 +10,21 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+ {
+  image: 'https://img.freepik.com/premium-photo/artificial-intelligence-concept-ai-chip-processor-digital-brain-technology_578399-6192.jpg', 
+  title: 'CheScan-AI',
+  description: 'An AI-powered tool for chemical structure analysis and visualization.',
+  technologies: ['TypeScript', 'JavaScript', 'HTML', 'CSS'],
+  longDescription: 'CheScan-AI is a cutting-edge project designed to analyze and visualize chemical structures using AI techniques. Built with TypeScript, it provides an interactive and user-friendly interface to explore molecular compositions, aiding researchers and chemists in their work.',
+  githubUrl: 'https://github.com/hassancodeanwar/CheScan-AI',
+  demoUrl: 'https://chescan-ai.netlify.app/', // Add demo URL here if available
+  achievements: [
+    'Developed an intuitive interface for chemical structure analysis',
+    'Integrated AI methods for accurate chemical property predictions',
+    'Enhanced visualization capabilities for molecular representations',
+    'Optimized performance with TypeScript for seamless user experience'
+  ]
+}, 
   {
   image: 'https://img.freepik.com/premium-photo/understanding-complexity-human-brain-anatomy-exploring-regions-functions_578399-6191.jpg', 
   title: 'BraineeClassifier',

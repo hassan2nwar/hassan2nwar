@@ -128,5 +128,20 @@ export const projects: Project[] = [
       'Optimized for fast load times using Next.js and image optimization',
       'Showcases complete professional and personal brand effectively'
     ]
-  }
+  },
+  {
+  image: 'https://raw.githubusercontent.com/hassancodeanwar/mohamed-allam-portfolio/refs/heads/main/img/Screenshot%202025-05-05%20080346.png',
+  title: 'Mohamed Allamai Portfolio Website',
+  description: 'A personal portfolio website built with modern web technologies to showcase skills, projects, and achievements.',
+  technologies: ['TypeScript', 'CSS', 'JavaScript', 'HTML'],
+  longDescription: 'This project highlights a personal portfolio built with modern web technologies to showcase skills, projects, and achievements. It features responsive design, dynamic content, and a modern styling approach.',
+  demoUrl: 'https://mohamedallamai.vercel.app/',
+  githubUrl: 'https://github.com/hassancodeanwar/mohamedallamai',
+  achievements: [
+    'Built a responsive and visually appealing portfolio website',
+    'Showcased personal projects and achievements effectively',
+    'Optimized for performance and accessibility across devices',
+    'Integrated modern web technologies for dynamic interactivity'
+  ]
+}
 ];

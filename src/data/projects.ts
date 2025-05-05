@@ -131,7 +131,7 @@ export const projects: Project[] = [
   },
   {
   image: 'https://raw.githubusercontent.com/hassancodeanwar/mohamed-allam-portfolio/refs/heads/main/img/Screenshot%202025-05-05%20080346.png',
-  title: 'Mohamed Allamai Portfolio Website',
+  title: 'Mohamed Allam Portfolio Website',
   description: 'A personal portfolio website built with modern web technologies to showcase skills, projects, and achievements.',
   technologies: ['TypeScript', 'CSS', 'JavaScript', 'HTML'],
   longDescription: 'This project highlights a personal portfolio built with modern web technologies to showcase skills, projects, and achievements. It features responsive design, dynamic content, and a modern styling approach.',

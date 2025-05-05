@@ -32,7 +32,7 @@ export const projects: Project[] = [
   technologies: ['Python', 'TensorFlow', 'Keras', 'flask', 'react'],
   longDescription: 'BraineeClassifier is an AI-powered model for brain tumor classification, leveraging deep learning techniques to detect and categorize different types of brain tumors from MRI scans. It utilizes CNN architectures trained on a labeled dataset to provide accurate and reliable predictions, assisting in medical diagnostics.',
   githubUrl: 'https://github.com/hassancodeanwar/BraineeClassifier',
-  demoUrl: 'https://brainee-classifier-web.vercel.app/',
+  demoUrl: 'https://braineeclassifier.vercel.app/',
   achievements: [
     'Achieved high classification accuracy for brain tumor detection',
     'Implemented CNN-based architecture for medical imaging analysis',

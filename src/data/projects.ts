@@ -113,5 +113,20 @@ export const projects: Project[] = [
     'Identified high-scoring teams with more than 6 goals',
     'Utilized pandas for efficient data manipulation'
   ]
-}
+},
+  {
+    image: 'https://github.com/hassancodeanwar/eptesamelhossiny/raw/main/public/images/screenshot.png',
+    title: 'Personal Portfolio for Eptesam El Hossiny',
+    description: 'A full-featured personal portfolio for Eptesam El Hossiny built with modern web technologies.',
+    technologies: ['Next.js', 'React', 'Tailwind CSS', 'TypeScript'],
+    longDescription: 'This project is a personal portfolio for Eptesam El Hossiny, showcasing her work, skills, and experience. Built using Next.js and Tailwind CSS, it offers a responsive, clean, and elegant design. The site is optimized for performance and accessibility, making it an ideal platform to present her professional profile.',
+    githubUrl: 'https://github.com/hassancodeanwar/eptesamelhossiny',
+    demoUrl: 'https://ebtesamelhossiny.vercel.app/',
+    achievements: [
+      'Built a fully responsive portfolio with modern design principles',
+      'Implemented smooth navigation and accessibility best practices',
+      'Optimized for fast load times using Next.js and image optimization',
+      'Showcases complete professional and personal brand effectively'
+    ]
+  }
 ];

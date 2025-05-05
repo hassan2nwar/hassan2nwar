@@ -17,7 +17,7 @@ export const projects: Project[] = [
   technologies: ['TypeScript', 'JavaScript', 'HTML', 'CSS'],
   longDescription: 'CheScan-AI is a cutting-edge project designed to analyze and visualize chemical structures using AI techniques. Built with TypeScript, it provides an interactive and user-friendly interface to explore molecular compositions, aiding researchers and chemists in their work.',
   githubUrl: 'https://github.com/hassancodeanwar/CheScan-AI',
-  demoUrl: 'https://chescan-ai.netlify.app/', // Add demo URL here if available
+  demoUrl: 'https://chescanai.vercel.app/', // Add demo URL here if available
   achievements: [
     'Developed an intuitive interface for chemical structure analysis',
     'Integrated AI methods for accurate chemical property predictions',

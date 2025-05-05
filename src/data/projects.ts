@@ -136,7 +136,7 @@ export const projects: Project[] = [
   technologies: ['TypeScript', 'CSS', 'JavaScript', 'HTML'],
   longDescription: 'This project highlights a personal portfolio built with modern web technologies to showcase skills, projects, and achievements. It features responsive design, dynamic content, and a modern styling approach.',
   demoUrl: 'https://mohamedallamai.vercel.app/',
-  githubUrl: 'https://github.com/hassancodeanwar/mohamedallamai',
+  githubUrl: '',
   achievements: [
     'Built a responsive and visually appealing portfolio website',
     'Showcased personal projects and achievements effectively',

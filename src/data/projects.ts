@@ -117,7 +117,7 @@ export const projects: Project[] = [
   {
     image: 'https://raw.githubusercontent.com/hassancodeanwar/eptesamelhossiny/refs/heads/main/img/Screenshot%202025-05-04%20205224.png',
     title: 'Dr. Eptesam El Hossiny – Professional Academic Website',
-    description: 'A full-featured personal portfolio for Eptesam El Hossiny built with modern web technologies.',
+    description: 'A full-featured personal portfolio for Dr. Eptesam El Hossiny built with modern web technologies.',
     technologies: ['Next.js', 'React', 'Tailwind CSS', 'TypeScript'],
     longDescription: 'This project is a personal portfolio for Eptesam El Hossiny, showcasing her work, skills, and experience. Built using Next.js and Tailwind CSS, it offers a responsive, clean, and elegant design. The site is optimized for performance and accessibility, making it an ideal platform to present her professional profile.',
     githubUrl: 'https://github.com/hassancodeanwar/eptesamelhossiny',

@@ -130,7 +130,7 @@ export const projects: Project[] = [
     ]
   },
   {
-  image: 'https://raw.githubusercontent.com/hassancodeanwar/mohamed-allam-portfolio/refs/heads/main/img/Screenshot%202025-05-05%20080346.png',
+  image: 'https://private-user-images.githubusercontent.com/126827134/441103569-8dc109d8-11cc-431a-98f7-2f62c46dc2e2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDY2MDE4NTgsIm5iZiI6MTc0NjYwMTU1OCwicGF0aCI6Ii8xMjY4MjcxMzQvNDQxMTAzNTY5LThkYzEwOWQ4LTExY2MtNDMxYS05OGY3LTJmNjJjNDZkYzJlMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwNTA3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDUwN1QwNzA1NThaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zYWZjYmE5N2ExNmJlMjY5M2RmYmY3ZDE5YTJlN2FmZWNmZWI1Y2VkYTllY2UzZDllNmEzZWMyNWM1NWQ3ZWMyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.4ZH89Jc5Afx74PUN9agRAjq4rPSR81DECM_JEPNQwdw',
   title: 'Mohamed Allam Portfolio Website',
   description: 'A personal portfolio website built with modern web technologies to showcase skills, projects, and achievements.',
   technologies: ['TypeScript', 'CSS', 'JavaScript', 'HTML'],

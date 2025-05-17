@@ -10,7 +10,31 @@ export interface Project {
 }
 
 export const projects: Project[] = [
- {
+   {
+    "image": "https://imgs.search.brave.com/zjwZYiSEY7YrMzMY2Z8Zz_BxaoljujoAIn4go_yEZtw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu/Y2UuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDIyLzA4LzA2/YUVCb2FyZF9mb3JfY29tcGFueS1zZXJ2aWNlcy5qcGc",
+    "title": "Real-Time American Sign Language (ASL) Recognition and Translation App",
+    "description": "A real-time app for recognizing 52 American Sign Language (ASL) word gestures using your webcam or images.",
+    "technologies": [
+      "TensorFlow",
+      "Keras",
+      "OpenCV",
+      "MediaPipe",
+      "Streamlit",
+      "NumPy",
+      "Pillow"
+    ],
+    "longDescription": "A Streamlit-based application that recognizes 52 common American Sign Language (ASL) word gestures in real time using a deep learning model with TensorFlow and MediaPipe. The app supports both live webcam input and image uploads, provides confidence scores, dual-hand detection, and displays system performance metrics. Designed for ease of use and robust error handling.",
+    "githubUrl": "https://github.com/mohamedallamai/Real-Time-American-Sign-Language-ASL-Recognition",
+    "demoUrl": "",
+    "achievements": [
+      "Developed real-time webcam and image-based ASL recognition for 52 gesture classes",
+      "Integrated TensorFlow and MediaPipe for high-accuracy hand gesture detection",
+      "Designed a user-friendly Streamlit interface for seamless user experience",
+      "Implemented dual-hand support and robust logging for error handling",
+      "Collaborated with a team to deliver a high-impact ASL recognition solution"
+    ]
+  },
+  {
   image: 'https://github.com/hassancodeanwar/CheScan-AI/blob/main/src/components/img/Screenshot%202025-04-27%20054629.png?raw=true', 
   title: 'CheScan-AI',
   description: 'An AI-powered tool for chemical structure analysis and visualization.',

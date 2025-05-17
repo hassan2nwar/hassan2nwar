@@ -11,7 +11,7 @@ export interface Project {
 
 export const projects: Project[] = [
    {
-    "image": "https://imgs.search.brave.com/zjwZYiSEY7YrMzMY2Z8Zz_BxaoljujoAIn4go_yEZtw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90b3dhcmRzZGF0YXNjaWVu/Y2UuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDIyLzA4LzA2/YUVCb2FyZF9mb3JfY29tcGFueS1zZXJ2aWNlcy5qcGc",
+    "image": "https://repository-images.githubusercontent.com/626408754/eecb7314-c74c-47c0-9065-b88e381751f5",
     "title": "Real-Time American Sign Language (ASL) Recognition and Translation App",
     "description": "A real-time app for recognizing 52 American Sign Language (ASL) word gestures using your webcam or images.",
     "technologies": [

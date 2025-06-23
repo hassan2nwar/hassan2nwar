@@ -19,7 +19,7 @@ export function About() {
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <a 
-                href="https://drive.google.com/file/d/1nZbjkPcT6EURsAjIQlTbOogGBH4oAq5C/view?usp=sharing" 
+                href="https://drive.google.com/file/d/1iLLcYhFDvYIcWxHdcNiGBYjFTT9GF-tJ/view?usp=drivesdk" 
                 className="flex items-center justify-center gap-3 bg-primary hover:bg-primary-dark text-white py-3 px-6 rounded-xl transition-colors group"
               >
                 <Download size={20} className="group-hover:translate-y-1 transition-transform" />

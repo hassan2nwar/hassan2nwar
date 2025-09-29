@@ -51,7 +51,7 @@ export function Hero() {
             <div className="relative">
               <div className="absolute -inset-4 bg-gradient-to-br from-primary via-primary-light to-primary-dark rounded-full blur-3xl opacity-20"></div>
               <img 
-                src="https://github.com/hassananwar01/portfolio/blob/main/src/img/03.jpg?raw=true"
+                src="https://raw.githubusercontent.com/anwar211944/me/refs/heads/main/2nwar.png"
                 alt="Hassan Anwar"
                 className="relative w-72 h-72 md:w-96 md:h-96 rounded-full object-cover border-4 border-primary/30 shadow-2xl"
               />
